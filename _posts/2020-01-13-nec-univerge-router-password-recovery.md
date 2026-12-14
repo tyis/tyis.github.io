@@ -1,7 +1,12 @@
 ---
 title: "NEC UNIVERGEルータのパスワードを忘れた場合"
 date: 2020-01-13 16:00:00 +0900
-categories: 
+last_modified_at: 2026-12-15 02:30:00 +0900
+categories: [ネットワーク, NEC]
+tags: [NEC, UNIVERGE, IX, ルーター, パスワードリカバリー, スーパーリセット]
+description: "NEC UNIVERGE IXルーターの管理者パスワードを忘れた場合のスーパーリセット手順です。実行すると設定が工場出荷時へ戻るため、事前にコンフィグ保存可否とローカルコンソール接続を確認してください。"
+excerpt: "NEC UNIVERGE IXルーターの管理者パスワードを忘れた場合に、ブートモニタからスーパーリセットして工場出荷時の設定へ戻す手順をまとめます。"
+permalink: /nec-univerge-router-password-recovery/
 published: true
 comments: true
 ---
@@ -64,3 +69,15 @@ Loading: ##################################### [OK]
 Router# 
 ```
 ## 初期化完了！
+
+## 初期化後の再設定・代替機の相談
+
+スーパーリセット後は工場出荷時の設定に戻るため、WAN/LAN、VPN、ルーティング、フィルタなどの再設定が必要です。拠点間VPNを再構築する場合は、[NEC UNIVERGE IXで構築するSite-to-Site IPsec VPN構築ガイド](https://shop.tyis.co.jp/nec-ix-site-to-site-vpn-guide/)と[VPNルーター比較](https://shop.tyis.co.jp/vpn-router-comparison/)も参考にしてください。機種固有の初期化例として、[NEC IX2105Z 初期化](https://blog.tyis.co.jp/nec-ix2105z-factory-reset/)も公開しています。
+
+代替機や検証機が必要な場合は、東洋電子商会のNEC中古機器も確認できます。以下は**2026年12月15日確認時点で在庫あり**だった商品です。在庫と価格は変動するため、購入前に商品ページで最新状態を確認してください。
+
+- [NEC UNIVERGE IX2105 ルーター](https://shop.tyis.co.jp/products/NEC-IX2105/) ― 5,000円
+- [NEC UNIVERGE IX2106 ルーター](https://shop.tyis.co.jp/products/NEC-IX2106/) ― 10,000円
+- [NEC UNIVERGE IX2215 ルーター](https://shop.tyis.co.jp/products/NEC-IX2215/) ― 20,000円
+- [NEC中古ネットワーク機器一覧](https://shop.tyis.co.jp/nec/)
+- [中古ネットワーク機器の保守サービス](https://shop.tyis.co.jp/maintenance/) ― 先出しセンドバック・オンサイト対応
