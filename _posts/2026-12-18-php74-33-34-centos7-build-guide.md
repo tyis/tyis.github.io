@@ -11,14 +11,14 @@ comments: true
 
 2026年12月17日、PHPプロジェクトは **PHP 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1** をセキュリティリリースとして公開しました。事前予告（12月16日）では、サポート中の全バージョンに影響する脆弱性を修正し、最高深刻度は **CRITICAL** とされていました。CRITICALの問題は、非標準の設定や珍しい構成でのみ該当するとの注記があります。
 
-PHP 7.4は公式サポートが終了しており、このリリースの対象外です。一方、Remiは7.4.33向けに **-34** を公開しました（リポジトリ上の日付は12月16日）。ただし提供されるのは **EL8 / EL9 向けのみ** で、CentOS 7（el7）向けのバイナリはありません。el7向けのRemi PHP 7.4は、2024年6月の7.4.33-15が最後です。
+PHP 7.4は公式サポートが終了しており、このリリースの対象外です。一方、Remiは7.4.33向けに **-34** を公開しました（changelogの日付は12月15日）。ただし提供されるのは **EL8 / EL9 向けのみ** で、CentOS 7（el7）向けのバイナリはありません。el7向けのRemi PHP 7.4は、2024年6月の7.4.33-15が最後です。
 
 当社では-34をCentOS 7でビルドし、検証まで終えました。ビルドスクリプトと成果物（RPM一式）はGitHubで公開しています。
 
 - リポジトリ: [tyis/php74-el7-build](https://github.com/tyis/php74-el7-build)
 - 成果物: [Releases v7.4.33-34](https://github.com/tyis/php74-el7-build/releases/tag/v7.4.33-34)
 
-手順の全体像は[-33のビルド記録](https://blog.tyis.co.jp/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E9%81%8B%E7%94%A8/php/php74-33-33-centos7-build-guide/)と共通です。本記事では、-34で変わった点とつまずいた箇所を中心にまとめます。
+手順の全体像は[-33のビルド記録](https://blog.tyis.co.jp/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E9%81%8B%E7%94%A8/php/php74-33-33-centos7-build-guide/)と共通ですが、本記事だけでもビルドできるよう、最小手順を後述します。本記事では、-34で変わった点とつまずいた箇所を中心にまとめます。
 
 ## まず結論
 
@@ -124,7 +124,19 @@ SRPM（`https://rpms.remirepo.net/SRPMS/php-7.4.33-34.remi.src.rpm`）の取得�
 
 ## ビルドと検証の結果
 
-GitHubリポジトリの `build-7.4.33-34.sh` を、Dockerの `centos:7` コンテナでそのまま実行できます。
+GitHubリポジトリの `build-7.4.33-34.sh` を、Dockerの `centos:7` コンテナでそのまま実行できます。最小手順は次のとおりです（root権限、ネットワーク接続、空きディスク約10GBが必要で、所要時間は約1時間です）。
+
+```bash
+# ホスト側
+docker run -it --name php74build centos:7
+
+# コンテナ内
+curl -LO https://raw.githubusercontent.com/tyis/php74-el7-build/main/build-7.4.33-34.sh
+chmod +x build-7.4.33-34.sh
+./build-7.4.33-34.sh
+```
+
+完了すると、RPMが `~/rpmbuild/RPMS/x86_64/` に出力されます。ホスト側へ取り出す場合は、別ターミナルから `docker cp php74build:/root/rpmbuild/RPMS ./RPMS` を実行してください。環境準備やEL7向け調整の詳細は、リポジトリのREADMEにまとめています。
 
 - 成果物：x86_64 RPM **35個** ＋ SRPM（SHA256は `SHA256SUMS-7.4.33-34.txt`）
 - テストスイート（`%check`）：総数16,024件／**パス9,122件／失敗0件**／期待された失敗41件／スキップ6,861件
