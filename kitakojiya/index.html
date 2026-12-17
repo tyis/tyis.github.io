@@ -113,7 +113,9 @@
       6.14㎡ 크고, 그 차이는 전부 4층입니다. 즉 신축 직후 등기 시점부터 지금 형상이었습니다.
       아래 4층 안은 현재 상태(베란다 없음) 기준으로 다시 짰고, 2층 베란다는 현장 미확인으로 표시했습니다.
       불법 증축인지는 이 자료만으로 단정할 수 없어 확인 항목에 넣어뒀습니다.
-      모든 평면은 원도면과 같은 방향입니다 — 왼쪽이 창 있는 남쪽 끝, 오른쪽이 계단 쪽 북쪽 끝입니다.</p>
+      모든 평면은 원도면과 같은 방향입니다 — 왼쪽이 창 있는 남쪽 끝, 오른쪽이 계단 쪽 북쪽 끝입니다.
+      현장 확인으로 형상을 정정했습니다: 폭은 남쪽 끝이 넓고 북쪽으로 갈수록 좁아지는 사다리꼴이며,
+      계단은 직선이 아니라 꺾어 돌아 오르는(스위치백형) 구조로 그렸습니다.</p>
   </div>
   <div class="revised">
     <b>에어컨 — 도면에 배관 위치 표기가 없습니다</b>
@@ -124,7 +126,7 @@
   </div>
   <div class="facts">
     <span>그리드 2,100+3,000+4,350+4,350 = 13,800mm</span>
-    <span>폭 남쪽 6,700 → 북쪽 7,228mm (사다리꼴)</span>
+    <span>폭 남쪽 7,228 → 북쪽 6,700mm (북쪽으로 갈수록 좁아짐)</span>
     <span>1F 15,500mm · 109.27㎡</span>
     <span>2F 95.54㎡ (실내 11,700 + 베란다 2,100 · 현장 미확인)</span>
     <span>3F 95.54㎡ · 사무실 약 73㎡ · 북서쪽 미니키친</span>
@@ -150,7 +152,7 @@
     <div class="plan-wrap" id="section-diagram"></div>
     <div class="principles">
       <div><b>① 리프트는 1↔2층만</b><p>소거·수리 대상 장비는 1층 반입 → 리프트 → 2층 작업 → 리프트 → 1층 출고로 끝나게 짭니다. 3·4층 가구·비품 반입은 계단 폭이 상한입니다.</p></div>
-      <div><b>② 계단은 북쪽, 창은 남쪽</b><p>사람은 북쪽 계단으로 들어옵니다. 4층 대회의실은 채광·전망 좋은 남쪽 끝 창가, 휴게실은 화장실·샤워·로커와 가까운 북쪽 코어 옆에 둡니다.</p></div>
+      <div><b>② 계단은 북쪽, 창은 남쪽</b><p>사람은 북쪽 끝에서 꺾어 돌아 오르는 계단으로 들어옵니다. 건물 폭은 남쪽이 넓고 북쪽으로 갈수록 좁아집니다. 4층 대회의실은 채광·전망 좋은 남쪽 끝 창가, 휴게실은 화장실·샤워·로커와 가까운 북쪽 코어 옆에 둡니다.</p></div>
       <div><b>③ 보안 구획은 가장 먼 끝</b><p>서버룸은 1층 북쪽 끝(현관에서 가장 먼 무창 구역), 소거실은 2층 북쪽 끝. 출입구를 지나 깊이 들어가야 닿습니다.</p></div>
       <div><b>④ 베란다는 2층만 — 그것도 미확인</b><p>4층 베란다는 현재 없습니다. 2층 베란다도 현장 확인 전이라 실외기·임시보관은 후보로만 둡니다. 4층 대회의실은 베란다 테라스 대신 남쪽 창가 채광을 쓰고, 휴게실은 북쪽 코어 옆에 둡니다.</p></div>
     </div>
@@ -165,6 +167,7 @@
       칸막이를 긋기 전에 아래부터 확인하면 재작업이 없습니다.</p>
     <table>
       <tr><th style="width:26%">항목</th><th>확인 내용</th></tr>
+      <tr><td><b>형상·계단</b></td><td>폭은 남쪽 끝이 넓고 북쪽으로 갈수록 좁아지는 사다리꼴(현장 확인 반영) — 북쪽 끝 실폭과 꺾어 돌아 오르는 계단의 출입 방향·참 위치를 실측으로 확정</td></tr>
       <tr><td><b>셔터 위치</b></td><td>도면에서 확정 불가 — 1층 남쪽 벽에 반입 셔터가 있는지, 크기와 단차는 어떤지 현장 확인</td></tr>
       <tr><td><b>리프트 가동 여부</b></td><td>750kg 화물 리프트(1~2F)의 현재 상태, 정기검사·수리 필요 여부 — 2층 작업 동선의 전제</td></tr>
       <tr><td><b>2F 베란다</b></td><td>존재 여부부터 현장 확인 — 있으면 방수·난간·배수·적재 하중, 실외기·임시보관 가능 여부</td></tr>
@@ -201,9 +204,9 @@
    x = 남쪽 끝(창)에서 북쪽 끝(계단·베란다) 방향, y = 동쪽 벽(직선)에서 서쪽 벽(비스듬) 방향, 단위 m */
 var S = 52;                 // px per meter (전 층 동일 축척)
 var BY = 500;               // 동쪽 벽 y(px)
-function widthAt(L, x, wn){ // 사다리꼴 폭: 남쪽 6.7m -> 북쪽 7.228m (1F 7.4m, 4F 등기 7.16m)
-  var north = wn || (L > 14 ? 7.4 : 7.228);
-  return 6.7 + (north - 6.7) * (x / L);
+function widthAt(L, x, ws){ // 사다리꼴 폭: 남쪽이 넓고 북쪽으로 갈수록 좁아짐. 남쪽 7.228m -> 북쪽 6.7m (1F 남쪽 7.4m, 4F 등기 남쪽 7.16m)
+  var south = ws || (L > 14 ? 7.4 : 7.228);
+  return south + (6.7 - south) * (x / L);
 }
 function esc(s){ return s.replace(/&/g,"&amp;"); }
 function PX(bx,x){ return bx + x*S; }
@@ -271,10 +274,31 @@ function meetingTable(bx,cx,cy,w,h,seats){
   }
   return out;
 }
-function stairH(bx,x,y,w,h,label){ /* 가로 방향 계단 */
-  var out=R(bx,x,y,w,h,"#eef2f6","#8496a6",1.4),i,n=Math.floor(w/0.28);
-  for(i=1;i<n;i++) out+=line(bx,x+i*0.28,y,x+i*0.28,y+h,"#b6c4d2",1.1);
-  if(label) out+=T(bx,x+w/2,y+h/2-0.14,label,13.5,800,"#42566a","middle",true);
+function stairU(bx,x,y,w,h,label){ /* 꺾어 돌아 오르는 계단(스위치백): 두 비행 + 북쪽 끝 참에서 U턴 */
+  var out=R(bx,x,y,w,h,"#eef2f6","#8496a6",1.4),i;
+  var lw=Math.min(0.55,w*0.24), fh=(h-0.16)/2, fx=x+w-lw;
+  out+=R(bx,fx,y,lw,h,"#e2eaf2","#8496a6",1.1);               /* 참(랜딩) */
+  out+=line(bx,x,y+fh,x+w,y+fh,"#8496a6",1.2);
+  out+=line(bx,x,y+fh+0.16,fx,y+fh+0.16,"#8496a6",1.2);
+  for(i=1;i*0.28<w-lw-0.05;i++){
+    out+=line(bx,x+i*0.28,y,x+i*0.28,y+fh,"#b6c4d2",1.1);
+    out+=line(bx,x+i*0.28,y+fh+0.16,x+i*0.28,y+h,"#b6c4d2",1.1);
+  }
+  var y1=y+fh/2, y2=y+h-fh/2, tx=fx+lw/2;
+  out+='<polyline points="'+PX(bx,x+0.18)+','+PY(y1)+' '+PX(bx,tx)+','+PY(y1)+' '+
+       PX(bx,tx)+','+PY(y2)+' '+PX(bx,x+0.3)+','+PY(y2)+
+       '" fill="none" stroke="#42566a" stroke-width="2.6" stroke-dasharray="6 4"/>';
+  out+='<path d="M'+PX(bx,x+0.3)+','+PY(y2)+' l11,-5 l0,10 z" fill="#42566a"/>';
+  if(label) out+=T(bx,x+(w-lw)/2,y+h/2-0.13,label,13.5,800,"#42566a","middle",true);
+  return out;
+}
+function stairFlight(bx,x,y,w,h,label,dir){ /* 스위치백의 한 비행 (3F: 하행·상행 두 팔 + 홀에서 꺾임) */
+  var out=R(bx,x,y,w,h,"#eef2f6","#8496a6",1.4),i;
+  for(i=1;i*0.28<w-0.05;i++) out+=line(bx,x+i*0.28,y,x+i*0.28,y+h,"#b6c4d2",1.1);
+  var cy=y+h/2, xa=dir>0?x+0.2:x+w-0.2, xb=dir>0?x+w-0.32:x+0.32;
+  out+=line(bx,xa,cy,xb,cy,"#42566a",2.6,"6 4");
+  out+='<path d="M'+PX(bx,xb)+','+PY(cy)+' l'+(dir>0?-11:11)+',-5 l0,10 z" fill="#42566a"/>';
+  if(label) out+=T(bx,x+w/2,y+h-0.32,label,13.5,800,"#42566a","middle",true);
   return out;
 }
 function liftShaft(bx,x,y,w,h){
@@ -314,8 +338,8 @@ function acPipe(bx,x1,y1,x2,y2){ /* 냉매배관 후보 경로 (미확정) */
 
 /* ---------- 층별 평면 생성 ---------- */
 function plan(cfg){
-  var L=cfg.L, bx=(920-L*S)/2, id=cfg.id, out="", wn=cfg.widthNorth;
-  var x0=bx, x1=bx+L*S, topL=PY(6.7), topR=PY(widthAt(L,L,wn));
+  var L=cfg.L, bx=(920-L*S)/2, id=cfg.id, out="", wn=cfg.widthSouth;
+  var x0=bx, x1=bx+L*S, topL=PY(widthAt(L,0,wn)), topR=PY(widthAt(L,L,wn));
   out+='<svg viewBox="0 0 920 600" role="img" aria-label="'+esc(cfg.title)+' 평면도 (실제 도면 형상 기반)">';
   out+='<defs><marker id="ah'+id+'" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">'+
        '<path d="M0,0 L9,4.5 L0,9 z" fill="'+cfg.color+'"/></marker>'+
@@ -365,7 +389,8 @@ function plan(cfg){
     out+='<text x="'+PX(bx,mx)+'" y="'+(BY+72)+'" font-size="12.5" font-weight="600" fill="#8496a6" text-anchor="middle">'+
          Math.round((segs[i+1]-segs[i])*1000).toLocaleString()+'</text>';
   }
-  out+='<text x="'+(x0-26)+'" y="'+((topL+BY)/2)+'" font-size="14" font-weight="700" fill="#5b6b7a" text-anchor="middle" transform="rotate(-90 '+(x0-26)+' '+((topL+BY)/2)+')">6,700</text>';
+  out+='<text x="'+(x0-26)+'" y="'+((topL+BY)/2)+'" font-size="14" font-weight="700" fill="#5b6b7a" text-anchor="middle" transform="rotate(-90 '+(x0-26)+' '+((topL+BY)/2)+')">'+
+       Math.round(widthAt(L,0,wn)*1000).toLocaleString()+'</text>';
   out+='<text x="'+(x1+18)+'" y="'+((topR+BY)/2)+'" font-size="14" font-weight="700" fill="#5b6b7a" text-anchor="middle" transform="rotate(-90 '+(x1+18)+' '+((topR+BY)/2)+')">'+
        Math.round(widthAt(L,L,wn)*1000).toLocaleString()+'</text>';
   out+='<text x="460" y="70" font-size="15" font-weight="700" fill="'+cfg.color+'" text-anchor="middle">'+esc(cfg.note)+'</text>';
@@ -383,15 +408,15 @@ var FLOORS=[
   westWindows:false, northWindows:[6.2,9.8],
   zones:[
     {x:0,    w:4.35, fill:"#dbe7f3", name:"반입·검수", area:"약 20㎡", labelX:2.17, labelY:6.3},
-    {x:4.35, w:7.35, fill:"#cfe0ef", name:"창고 · 파렛트 랙", area:"약 50㎡", labelX:8.0, labelY:6.62},
-    {x:11.7, w:3.8,  fill:"#b9d0e8", name:"서버룸", area:"약 28㎡ · 보안 구획", labelX:13.6, labelY:6.55}
+    {x:4.35, w:7.35, fill:"#cfe0ef", name:"창고 · 파렛트 랙", area:"약 50㎡", labelX:8.0, labelY:6.42},
+    {x:11.7, w:3.8,  fill:"#b9d0e8", name:"서버룸", area:"약 28㎡ · 보안 구획", labelX:13.6, labelY:6.28}
   ],
   furniture:function(bx,L){
     var o="";
     /* 남쪽 코어: 현관·계단·리프트·화장실 (도면 위치) */
     o+=coreBox(bx,0,0,1.25,1.95,"현관");
     o+=line(bx,0,0.7,0,1.7,"#1f7a6d",6);
-    o+=stairH(bx,1.35,0,2.65,1.15,"계단");
+    o+=stairU(bx,1.35,0,2.65,1.15,"계단");
     o+=liftShaft(bx,1.35,1.5,1.5,1.8);
     o+=coreBox(bx,4.05,0,0.85,1.3,"화장실");
     /* 셔터 후보 (남쪽 벽, 미확정) */
@@ -439,22 +464,22 @@ var FLOORS=[
 },
 {
   id:2, no:"2F", role:"데이터 소거실 + 수리실 + 창고", area:"95.54㎡ · 실내 11,700 + 베란다 2,100mm(미확인)", color:"#1f7a6d",
-  tag:"작업의 층. 리프트 샤프트가 실내 남쪽에 돌출해 있고 계단은 동쪽 벽을 따라 길게 놓여 있습니다. 소거실은 계단에서 가장 먼 북쪽 끝, 도면상 베란다(현장 미확인) 바로 옆에 둡니다.",
+  tag:"작업의 층. 리프트 샤프트가 실내 남쪽에 돌출해 있고 계단은 동쪽 벽 쪽에서 꺾어 돌아 오르는 구조입니다. 소거실은 계단에서 가장 먼 북쪽 끝, 도면상 베란다(현장 미확인) 바로 옆에 둡니다.",
   L:13.8, grid:[2.1,5.1,9.45], title:"2층 소거실·수리실", eastLabel:"북쪽 끝 · 베란다(미확인)",
-  note:"리프트 샤프트 돌출 · 계단은 동쪽 벽 따라 · 화장실 없음",
+  note:"리프트 샤프트 돌출 · 계단은 꺾어 돌아 오름 · 화장실 없음",
   westWindows:true, northWindows:[6.4,9.6],
   zones:[
     {x:0,    w:3.6, fill:"#e2f0ec", name:"검수·포장", area:"약 22㎡", labelX:1.8, labelY:6.3},
     {x:3.6,  w:4.2, fill:"#d2e8e1", name:"수리실", area:"약 24㎡", labelX:4.55, labelY:6.3},
     {x:7.8,  w:1.8, fill:"#c4e2d9", name:"재고 창고", area:"약 12㎡", labelX:8.7, labelY:6.3},
-    {x:9.6,  w:2.1, fill:"#a3d2c6", name:"소거실", area:"약 14㎡ · 보안 구획", labelX:10.65, labelY:6.55},
+    {x:9.6,  w:2.1, fill:"#a3d2c6", name:"소거실", area:"약 14㎡ · 보안 구획", labelX:10.65, labelY:6.35},
     {x:11.7, w:2.1, fill:"#e6ebe4", name:"베란다", area:"현장 미확인", labelX:12.75, labelY:4.15}
   ],
   furniture:function(bx,L){
     var o="";
     /* 도면 고정 요소: 리프트 샤프트 + 동쪽 계단 */
     o+=liftShaft(bx,3.6,1.35,1.5,1.8);
-    o+=stairH(bx,5.3,0,5.0,1.15,"계단 (동쪽 벽 따라 북쪽으로)");
+    o+=stairU(bx,5.3,0,5.0,1.15,"계단 (꺾어 돌아 오름)");
     /* 검수·포장 (남쪽 창가) */
     o+=benchH(bx,0.35,4.9,2.9);
     o+=T(bx,1.8,5.82,"입고 검수대",13,700,"#3d6b60","middle",true);
@@ -473,8 +498,8 @@ var FLOORS=[
     o+=T(bx,8.45,3.6,"재고 선반",12.5,700,"#3d6b60","middle",true);
     /* 소거실 */
     o+=doorMark(bx,9.6,4.5,5.3,"#1f5a4f");
-    o+=R(bx,9.85,5.15,1.6,0.8,"#5da894","#1f5a4f",1.6);
-    o+=T(bx,10.65,5.47,"소거 장비",13.5,800,"#ffffff");
+    o+=R(bx,9.85,4.95,1.6,0.8,"#5da894","#1f5a4f",1.6);
+    o+=T(bx,10.65,5.27,"소거 장비",13.5,800,"#ffffff");
     o+=R(bx,9.85,3.55,1.6,1.25,"#ffffff","#1f5a4f",2);
     o+=T(bx,10.65,4.42,"보관 케이지",13,800,"#1f5a4f");
     o+=T(bx,10.65,3.95,"미소거 / 완료 분리",11.5,700,"#5b8578");
@@ -501,7 +526,7 @@ var FLOORS=[
     "<b>소거실을 북쪽 끝, 도면상 베란다 옆에.</b> 계단 입구에서 가장 멀어 통제구역으로 분리하기 쉽고, 이중문·케이지·CCTV로 인증 심사 때 설명이 쉽습니다.",
     "<b>검수·포장은 리프트와 남쪽 창 사이.</b> 들어오는 물건과 나가는 물건이 같은 구역에서 처리되고, 창가라 검수 작업 채광이 좋습니다.",
     "<b>수리실은 중앙, 재고는 그 북쪽.</b> 수리 완료품이 재고 선반으로 바로 넘어가고, 소거 대상만 더 북쪽 보안 구획으로 들어갑니다.",
-    "<b>동쪽 계단 앞 통로는 비우기.</b> 계단이 동쪽 벽을 따라 길게 있어, 그 앞 동선이 층 전체의 주 통로입니다. 선반은 서쪽 벽 위주로 붙입니다."
+    "<b>동쪽 계단 앞 통로는 비우기.</b> 꺾어 돌아 오르는 계단이 동쪽 벽 쪽에 길게 있어, 그 앞 동선이 층 전체의 주 통로입니다. 선반은 서쪽 벽 위주로 붙입니다."
   ],
   warn:["리프트 현재 가동 여부 — 멈춰 있으면 2층 작업 동선 전체가 계단 경유가 됨",
         "소거 전후 보관 분리, 출입기록·CCTV 사각지대 확인",
@@ -510,13 +535,13 @@ var FLOORS=[
 },
 {
   id:3, no:"3F", role:"사무실 (OAフロア)", area:"95.54㎡ · 사무실 약 73㎡ + 계단실", color:"#b06f1e",
-  tag:"직원의 층. 북쪽 2,600mm가 계단실(동쪽 하행·서쪽 상행·가운데 홀)이고, 사무실은 그 남쪽 약 73㎡입니다. 계단실 바로 옆 북서쪽에는 기존 미니키친(주방)이 있고, OAフロア H50 + 타일카펫, 슬로프는 계단실 출입구에 둡니다.",
+  tag:"직원의 층. 북쪽 2,600mm가 계단실(동쪽 하행·서쪽 상행이 홀에서 꺾이는 스위치백형)이고, 사무실은 그 남쪽 약 73㎡입니다. 계단실 바로 옆 북서쪽에는 기존 미니키친(주방)이 있고, OAフロア H50 + 타일카펫, 슬로프는 계단실 출입구에 둡니다.",
   L:13.8, grid:[2.1,5.1,9.45], title:"3층 사무실", eastLabel:"북쪽 끝 · 계단실",
   note:"OAフロア H50 · 슬로프는 계단실 출입구 · 창은 남쪽 끝",
   westWindows:true, northWindows:[4.6,7.8],
   zones:[
     {x:0,    w:3.4, fill:"#f7ecd9", name:"집중·부스", labelX:1.7, labelY:6.42},
-    {x:3.4,  w:5.6, fill:"#f3e3c8", name:"데스크 섬 12석", labelX:6.2, labelY:6.42},
+    {x:3.4,  w:5.6, fill:"#f3e3c8", name:"데스크 섬 12석", labelX:6.2, labelY:6.3},
     {x:9.0,  w:2.2, fill:"#eed9b8", name:"공용·수납", labelX:10.1, labelY:5.48},
     {x:11.2, w:2.6, fill:"#e3e8ed", name:"", labelX:0, labelY:0}
   ],
@@ -535,10 +560,10 @@ var FLOORS=[
     o+=deskIsland(bx,6.2,2.0,3);
     o+=T(bx,6.2,0.62,"● OA타ップ (섬 중앙 바닥 콘센트·LAN)",12.5,700,"#b06f1e","middle",true);
     /* 공용·수납 (입구 쪽) + 기존 미니키친 (북서쪽, 계단실 옆) */
-    o+=R(bx,9.25,6.25,1.75,0.62,"#cfe3ee","#4a7a9c",1.8);
-    o+=R(bx,9.42,6.35,0.62,0.42,"#ffffff","#4a7a9c",1.4);
-    o+='<circle cx="'+PX(bx,10.62)+'" cy="'+PY(6.56)+'" r="11" fill="#ffffff" stroke="#4a7a9c" stroke-width="1.4"/>';
-    o+=T(bx,10.12,5.95,"미니키친 (기존 주방)",12.5,800,"#2c4a63","middle",true);
+    o+=R(bx,9.25,6.02,1.75,0.62,"#cfe3ee","#4a7a9c",1.8);
+    o+=R(bx,9.42,6.12,0.62,0.42,"#ffffff","#4a7a9c",1.4);
+    o+='<circle cx="'+PX(bx,10.62)+'" cy="'+PY(6.33)+'" r="11" fill="#ffffff" stroke="#4a7a9c" stroke-width="1.4"/>';
+    o+=T(bx,10.12,5.74,"미니키친 (기존 주방)",12.5,800,"#2c4a63","middle",true);
     o+=shelfRowH(bx,9.25,4.72,2);
     o+=R(bx,9.35,3.95,0.85,0.6,"#d8c9a8","#8a5f22",1.3);
     o+=T(bx,9.77,4.12,"프린터",11.5,700,"#6e4c16","middle",true);
@@ -548,10 +573,13 @@ var FLOORS=[
     o+=R(bx,10.5,2.75,0.7,1.3,"#e8cf9f","#8a5f22",1.6);
     o+=T(bx,10.85,3.25,"슬로프",11.5,800,"#6e4c16","middle",true);
     o+=doorMark(bx,11.2,2.9,3.9,"#42566a");
-    o+=stairH(bx,11.5,0.3,2.05,1.55,"하행 계단");
-    o+=stairH(bx,11.5,5.2,2.05,1.65,"상행 계단");
-    o+=coreBox(bx,11.3,4.0,1.05,1.05,"화장실","세면");
-    o+=T(bx,12.85,3.32,"계단실 홀",13.5,800,"#42566a","middle",true);
+    o+=stairFlight(bx,11.5,0.3,2.05,1.55,"하행 계단",-1);
+    o+=stairFlight(bx,11.5,5.0,2.05,1.55,"상행 계단",1);
+    o+=coreBox(bx,11.3,3.85,1.05,1.0,"화장실","세면");
+    o+='<path d="M'+PX(bx,13.2)+','+PY(2.05)+' L'+PX(bx,13.2)+','+PY(4.75)+
+       '" fill="none" stroke="#42566a" stroke-width="2.6" stroke-dasharray="6 4"/>';
+    o+='<path d="M'+PX(bx,13.2)+','+PY(4.85)+' l-5,11 l10,0 z" fill="#42566a"/>';
+    o+=T(bx,12.7,3.05,"계단실 홀 · 꺾어 돌아 오름",12.5,800,"#42566a","middle",true);
     /* 에어컨 신설: 업무용 천정카세트 4~5마력 동시트윈 2대 (중앙부 배치안) */
     o+=acPipe(bx,5.0,3.42,11.2,3.42);
     o+=acUnit(bx,5.0,3.42,"");
@@ -583,13 +611,13 @@ var FLOORS=[
 {
   id:4, no:"4F", role:"회의실 + 휴게실 + 샤워부스", area:"84.75㎡(등기) · 길이 약 12,300mm", color:"#7a4a7e",
   tag:"사람을 맞는 층. 현재 베란다는 없습니다(등기 형상, 길이 약 12,300mm). 대회의실은 채광·전망이 좋은 남쪽 끝 창가, 휴게실은 서쪽 벽 화장실·샤워·로커와 가까운 북쪽 코어 옆, 소회의실은 중앙입니다. 화장실은 본인 전용이라 1개소로 줄여, 화장실 1개소·세면·샤워부스를 서쪽 벽 북쪽寄り에 일렬로 옮기고, 동쪽 벽 복도로 방문객이 휴게실을 거치지 않고 대회의실에 닿게 합니다.",
-  L:12.3, widthNorth:7.16, grid:[2.1,5.1,10.2], title:"4층 회의실·휴게실", eastLabel:"북쪽 끝 · 계단·홀·로커",
+  L:12.3, widthSouth:7.16, grid:[2.1,5.1,10.2], title:"4층 회의실·휴게실", eastLabel:"북쪽 끝 · 계단·홀·로커",
   note:"현재 상태 기준 — 베란다 없음 · 화장실·세면·샤워 서쪽 벽 일렬",
   westWindows:true, northWindows:[4.6],
   zones:[
     {x:0,    w:4.2, fill:"#d7bfe0", name:"대회의실", area:"약 26㎡ · 10인", labelX:2.1, labelY:6.35},
     {x:4.2,  w:2.7, y0:1.2, h:5.8, fill:"#e4d3ea", name:"소회의실", area:"약 12㎡ · 6인", labelX:5.55, labelY:4.55},
-    {x:6.9,  w:3.3, y0:1.2, h:4.0, fill:"#efe4f2", name:"휴게실", area:"약 13㎡", labelX:8.55, labelY:4.02},
+    {x:6.9,  w:3.3, y0:1.2, h:4.0, fill:"#efe4f2", name:"휴게실", area:"약 13㎡", labelX:8.55, labelY:3.82},
     {x:4.2,  w:6.0, y0:0, h:1.2, fill:"#f0ece4", name:"복도", labelX:5.55, labelY:0.82},
     {x:10.2, w:2.1, fill:"#e3e8ed", name:"", labelX:0, labelY:0}
   ],
@@ -606,45 +634,45 @@ var FLOORS=[
     o+=meetingTable(bx,5.55,2.9,1.9,0.95,6);
     o+=R(bx,4.32,2.25,0.14,1.3,"#7a4a7e","#7a4a7e");
     /* 휴게실 (북쪽 코어 옆, 전실·로커와 연결) */
-    o+=benchH(bx,7.15,4.45,2.55);
-    o+=T(bx,8.42,4.68,"커피 카운터·싱크",12,700,"#6a4470","middle",true);
+    o+=benchH(bx,7.15,4.12,2.55);
+    o+=T(bx,8.42,4.35,"커피 카운터·싱크",12,700,"#6a4470","middle",true);
     o+=meetingTable(bx,8.0,2.4,1.7,0.9,4);
     o+=T(bx,8.0,2.27,"다이닝",11.5,700,"#6a4470","middle",true);
     o+=R(bx,9.35,1.5,0.75,2.2,"#c9a8d4","#7a4a7e",1.6);
     o+='<text x="'+PX(bx,9.72)+'" y="'+PY(2.6)+'" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" transform="rotate(-90 '+PX(bx,9.72)+' '+PY(2.6)+')">소파</text>';
     /* 서쪽 벽 일렬: 샤워부스 0812 · 세면 · 화장실 1개소 (본인 전용, 화장실이 북쪽 기존 계통에 가장 가깝게) */
-    o+=R(bx,4.8,5.2,3.35,1.92,"#e9eff5","#8496a6",2);
-    o+=R(bx,4.88,6.05,1.14,0.8,"#bcd9ea","#3a6b8a",2.2);
-    o+='<circle cx="'+PX(bx,5.12)+'" cy="'+PY(6.45)+'" r="8" fill="#ffffff" stroke="#3a6b8a" stroke-width="1.6"/>';
-    o+=T(bx,5.62,6.55,"샤워부스",11.5,800,"#2c4a63");
-    o+=T(bx,5.62,6.22,"0812",10.5,700,"#3a6b8a");
-    o+=R(bx,6.2,6.5,0.8,0.42,"#cfe3ee","#4a7a9c",1.4);
-    o+='<circle cx="'+PX(bx,6.6)+'" cy="'+PY(6.71)+'" r="9" fill="#ffffff" stroke="#4a7a9c" stroke-width="1.4"/>';
-    o+=T(bx,6.6,6.18,"세면",11.5,800,"#2c4a63","middle",true);
-    o+=R(bx,7.15,5.95,0.85,0.98,"#ffffff","#8496a6",1.4);
-    o+='<circle cx="'+PX(bx,7.57)+'" cy="'+PY(6.68)+'" r="10" fill="#ffffff" stroke="#8496a6" stroke-width="1.5"/>';
-    o+=T(bx,7.57,6.18,"화장실 1개소",11.5,800,"#42566a","middle",true);
+    o+=R(bx,4.8,5.0,3.35,1.68,"#e9eff5","#8496a6",2);
+    o+=R(bx,4.88,5.8,1.14,0.8,"#bcd9ea","#3a6b8a",2.2);
+    o+='<circle cx="'+PX(bx,5.12)+'" cy="'+PY(6.2)+'" r="8" fill="#ffffff" stroke="#3a6b8a" stroke-width="1.6"/>';
+    o+=T(bx,5.62,6.32,"샤워부스",11.5,800,"#2c4a63");
+    o+=T(bx,5.62,6.0,"0812",10.5,700,"#3a6b8a");
+    o+=R(bx,6.2,6.22,0.8,0.42,"#cfe3ee","#4a7a9c",1.4);
+    o+='<circle cx="'+PX(bx,6.6)+'" cy="'+PY(6.43)+'" r="9" fill="#ffffff" stroke="#4a7a9c" stroke-width="1.4"/>';
+    o+=T(bx,6.6,5.92,"세면",11.5,800,"#2c4a63","middle",true);
+    o+=R(bx,7.15,5.68,0.85,0.95,"#ffffff","#8496a6",1.4);
+    o+='<circle cx="'+PX(bx,7.57)+'" cy="'+PY(6.4)+'" r="10" fill="#ffffff" stroke="#8496a6" stroke-width="1.5"/>';
+    o+=T(bx,7.57,5.9,"화장실 1개소",11.5,800,"#42566a","middle",true);
     /* 배수 연장: 서쪽 벽 따라 북쪽 기존 계통까지 (구배 확보가 핵심) */
-    o+=line(bx,5.0,7.0,10.32,7.0,"#3a6b8a",2.4,"7 5");
-    o+='<circle cx="'+PX(bx,10.35)+'" cy="'+PY(7.0)+'" r="7" fill="#3a6b8a"/>';
-    o+=T(bx,6.47,5.34,"전실 · 배수 연장 → 북쪽 기존 계통",11.5,800,"#2c4a63","middle",true);
+    o+=line(bx,5.0,6.72,10.32,6.72,"#3a6b8a",2.4,"7 5");
+    o+='<circle cx="'+PX(bx,10.35)+'" cy="'+PY(6.72)+'" r="7" fill="#3a6b8a"/>';
+    o+=T(bx,6.47,5.18,"전실 · 배수 연장 → 북쪽 기존 계통",11.5,800,"#2c4a63","middle",true);
     /* 비워진 북쪽 끝: 로커실·탈의 (화장실 1개소로 줄인 만큼 확대) + 계단·홀·수납 */
-    o+=R(bx,8.15,5.2,2.05,1.92,"#e9eff5","#8496a6",2);
-    o+=T(bx,9.17,6.42,"로커실·탈의",13,800,"#42566a");
-    o+=T(bx,9.17,6.02,"화장실 1개소로 줄여 확대",11,700,"#8496a6");
-    o+=stairH(bx,10.35,5.25,1.8,1.75,"계단");
-    o+=coreBox(bx,10.35,3.3,1.8,1.75,"홀·대기");
+    o+=R(bx,8.15,5.0,2.05,1.68,"#e9eff5","#8496a6",2);
+    o+=T(bx,9.17,6.18,"로커실·탈의",13,800,"#42566a");
+    o+=T(bx,9.17,5.8,"화장실 1개소로 줄여 확대",11,700,"#8496a6");
+    o+=stairU(bx,10.35,4.95,1.8,1.65,"계단");
+    o+=coreBox(bx,10.35,3.15,1.8,1.65,"홀·대기");
     o+=coreBox(bx,10.35,0.35,1.8,2.7,"비품 수납");
     /* 탈의 동선: 로커실 → 전실 → 샤워부스 */
-    o+=arrow(bx,9.3,5.68,5.85,5.68,"#7a4a7e",4);
+    o+=arrow(bx,9.3,5.42,5.85,5.42,"#7a4a7e",4);
     /* 출입구: 동쪽 복도에서 각 방으로 (방문객은 휴게실을 거치지 않음) */
     o+=doorMark(bx,10.2,0.25,1.05,"#7a4a7e");
     o+=line(bx,7.95,1.2,8.85,1.2,"#7a4a7e",5);
     o+=line(bx,5.1,1.2,6.0,1.2,"#7a4a7e",5);
     o+=doorMark(bx,4.2,0.25,1.05,"#7a4a7e");
-    o+=line(bx,7.3,5.2,7.9,5.2,"#7a4a7e",5);
-    o+=line(bx,9.0,5.2,9.6,5.2,"#7a4a7e",5);
-    o+=doorMark(bx,8.15,5.45,6.05,"#7a4a7e");
+    o+=line(bx,7.3,5.0,7.9,5.0,"#7a4a7e",5);
+    o+=line(bx,9.0,5.0,9.6,5.0,"#7a4a7e",5);
+    o+=doorMark(bx,8.15,5.22,5.82,"#7a4a7e");
     /* 에어컨 증설: 방별 실내기 (개별 제어) + 배관 후보 경로 */
     o+=acPipe(bx,2.1,1.55,10.2,1.55);
     o+=acUnit(bx,3.35,5.15,"대회의실 AC");
@@ -717,7 +745,14 @@ function sectionSVG(){
     var sy=top+i*(bh+gap);
     o+='<rect x="'+stairX+'" y="'+sy+'" width="58" height="'+bh+'" fill="rgba(255,255,255,.6)" stroke="#8496a6" stroke-width="1.2"/>';
   }
-  o+='<text x="'+(stairX+29)+'" y="'+(top+3*(bh+gap)+bh/2+5)+'" font-size="14" font-weight="800" fill="#42566a" text-anchor="middle">계단</text>';
+  for(var i=0;i<4;i++){
+    var zy=top+i*(bh+gap);
+    o+='<polyline points="'+(stairX+8)+','+(zy+bh-12)+' '+(stairX+29)+','+(zy+bh/2+6)+' '+
+       (stairX+8)+','+(zy+bh/2-6)+' '+(stairX+50)+','+(zy+12)+
+       '" fill="none" stroke="#42566a" stroke-width="2.6" stroke-dasharray="5 4"/>';
+  }
+  o+='<text x="'+(stairX+29)+'" y="'+(top+3*(bh+gap)+bh/2+5)+'" font-size="13" font-weight="800" fill="#42566a" text-anchor="middle" style="paint-order:stroke" stroke="#ffffff" stroke-width="3.5">계단</text>';
+  o+='<text x="'+(stairX-12)+'" y="'+(top+bh/2-16)+'" font-size="13.5" font-weight="700" fill="#5b6b7a" text-anchor="end">꺾어 돌아 오르는 계단 · 폭은 북쪽으로 갈수록 좁아짐</text>';
   /* 리프트 샤프트: 1~2F만 */
   var liftX=xUpper+3.6*pxm, liftY=top+2*(bh+gap), liftH=2*bh+gap;
   o+='<rect x="'+liftX+'" y="'+liftY+'" width="40" height="'+liftH+'" fill="rgba(255,255,255,.75)" stroke="#2f5d8a" stroke-width="2"/>';
