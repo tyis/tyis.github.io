@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /kitakojiya/
+
+Sitemap: https://blog.tyis.co.jp/sitemap.xml
