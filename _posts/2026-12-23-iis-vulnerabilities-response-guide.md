@@ -36,8 +36,8 @@ comments: true
 
 Windows Server 2008 R2から2025まで同じスクリプトで点検できます。読み取り専用で、設定変更は行わず、秘密情報（machineKeyの値など）も出力しません。
 
-- ダウンロード: [iis-vuln-check-202612.ps1](/assets/files/iis-vuln-check-202612.ps1)
-- ソース確認（GitHub）: [tyis/tyis.github.io](https://github.com/tyis/tyis.github.io/blob/master/assets/files/iis-vuln-check-202612.ps1){:target="_blank"}
+- ダウンロード: [iis-vuln-check-202612.ps1](https://raw.githubusercontent.com/tyis/iis-vuln-check/main/iis-vuln-check-202612.ps1){:target="_blank"}
+- ソース確認・使い方（GitHub）: [tyis/iis-vuln-check](https://github.com/tyis/iis-vuln-check){:target="_blank"}
 
 管理者権限のPowerShellで実行します。
 
